@@ -1,0 +1,16 @@
+Dry_mass = float(input("What is the weightof the rocket without a motor (KG)"))
+Motor_mass = float(input("What is the weight of the motor (KG)"))
+Average_thrust = float(input("What is the engines thrust in newtons (Newtons)"))
+Burn_time = float(input("How long does the engine fire for (Seconds)"))
+
+calculation_1 = Dry_mass + Motor_mass
+calculation_2 = Average_thrust / calculation_1 * 9.81
+
+if calculation_2 < 5 
+  print("The launch is currently unsafe")
+else 
+  print("The rocket is safe to be launched")
+
+calculation_3 = Average_thrust / calculation_1 - 9.81
+
+print(
